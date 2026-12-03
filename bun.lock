@@ -5,7 +5,7 @@
     "": {
       "name": "displate",
       "dependencies": {
-        "@fullcalendar/preact": "=7.1.1",
+        "@fullcalendar/preact": "=7.1.5",
         "linkedom": "=0.18.13",
         "pino": "=10.4.0",
         "preact": "=11.0.1",
@@ -41,11 +41,11 @@
 
     "@biomejs/cli-win32-x64": ["@biomejs/cli-win32-x64@2.5.15", "", { "os": "win32", "cpu": "x64" }, "sha512-yAzh4UqEImV6Hcy0zjUqNfJAsUhoD64FBQCdTG8Md/Z2wQeVP/ZmJ3XRYAs1g8J9fjTFyl2fCtc5FB5til47+g=="],
 
-    "@full-ui/headless-calendar": ["@full-ui/headless-calendar@7.1.1", "", { "peerDependencies": { "temporal-polyfill": "^1.0.1" } }, "sha512-WaZw5t4K+JlLDw/1ucnjnOznXJJ/86bZWgeNIh8Xac62/+nn0VMO4HqCFKk9ylFnrng4zLy4iAjkFuH6jjS3Ow=="],
+    "@full-ui/headless-calendar": ["@full-ui/headless-calendar@7.1.5", "", { "peerDependencies": { "temporal-polyfill": "^1.0.7" } }, "sha512-kTSGhUM7NkdJFvv6Pu9WWQrLDUg9L/1l1DSOp/IoOEutH0n2AEu10wWXl37kgXHU1+3WpxDM7h+MXTaO++QH2A=="],
 
-    "@fullcalendar/core": ["@fullcalendar/core@7.1.1", "", { "peerDependencies": { "@full-ui/headless-calendar": "7.1.1", "temporal-polyfill": "^1.0.1" } }, "sha512-QYTmaq52uxvGLk9EX60p+4zYIE+baGDdbYEITW4iovevohlpl1Jg7u3X2hfW1//yk0cs7d1Kd3yOBcaMnObITg=="],
+    "@fullcalendar/core": ["@fullcalendar/core@7.1.5", "", { "peerDependencies": { "@full-ui/headless-calendar": "7.1.5", "temporal-polyfill": "^1.0.7" } }, "sha512-adUp5YFeQmEJ5MAF0Qs3U0cNNvxQQ+dmAXiG5FFzrHULMkdB0ktnyTkcGcfM9ZlDlO4cxrRLXFiBwALJ13+Utg=="],
 
-    "@fullcalendar/preact": ["@fullcalendar/preact@7.1.1", "", { "dependencies": { "@full-ui/headless-calendar": "7.1.1", "@fullcalendar/core": "7.1.1" }, "peerDependencies": { "preact": "^10.29.0", "temporal-polyfill": "^1.0.1" } }, "sha512-AqUSBgOeO3D3roVbBZzxsT8/VQNa2TB+fFVyCeI9KwTWwuUKJ0nfQq12yNP48f5zjrxretAUBE/HMNKRZMpLzw=="],
+    "@fullcalendar/preact": ["@fullcalendar/preact@7.1.5", "", { "dependencies": { "@full-ui/headless-calendar": "7.1.5", "@fullcalendar/core": "7.1.5" }, "peerDependencies": { "preact": "^10.29.0", "temporal-polyfill": "^1.0.7" } }, "sha512-eQFjSrCrJmnrDa4sCfuI6ESFC0d62sL8sp4IuEij1CL8RQPcZSgBTSzXcZvxoK7D7E547xu8Apvwfy50lkbowQ=="],
 
     "@pinojs/redact": ["@pinojs/redact@0.4.0", "", {}, "sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg=="],
 
