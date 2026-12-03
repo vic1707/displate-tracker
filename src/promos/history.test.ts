@@ -213,3 +213,25 @@ test("reprocessing the same undated observation is idempotent", () => {
 	expect(updatePromoHistory(history, snapshot)).toEqual(history);
 	expect(mergePromoHistory([snapshot, snapshot])).toEqual(history);
 });
+
+test("Wayback confirmation updates the source and changed replays retain prior campaigns", () => {
+	const date = Temporal.Instant.from("2024-06-05T13:57:36Z");
+	const saved: PromoDetails = {
+		code: "SAVE20",
+		offers: [{ kind: "discount", condition: "unknown", discountPercent: 20 }],
+		startDate: Temporal.Instant.from("2024-06-05T08:00:00Z"),
+		endDate: Temporal.Instant.from("2024-06-06T08:00:00Z"),
+		_source: "wayback",
+	};
+	const replacement = { ...saved, code: "DEAL" };
+	const snapshots: Array<PromoSnapshot> = [{ date, promos: [replacement], source: "wayback" }];
+	for (const _source of ["wayback", "displate", undefined] as const) {
+		const observed = { ...saved, _source };
+		const caughtUp = reconcilePromoHistory([{ date, promos: [saved], source: "wayback" }], [observed]);
+		expect(caughtUp[0]?._source).toBe("wayback");
+		const rebuilt = reconcilePromoHistory(snapshots, caughtUp);
+		expect(rebuilt.map((promo) => promo.code)).toEqual(["DEAL", "SAVE20"]);
+		expect(reconcilePromoHistory(snapshots, rebuilt)).toEqual(rebuilt);
+		expect(reconcilePromoHistory([{ date, promos: [], source: "wayback" }], rebuilt)).toEqual(rebuilt);
+	}
+});

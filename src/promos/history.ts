@@ -50,7 +50,8 @@ export function reconcilePromoHistory(
 		const index = rebuilt.findIndex((archived) => isSameCampaign(promo, archived));
 		const archived = rebuilt[index];
 		if (archived) rebuilt[index] = mergeCampaign(promo, archived);
-		else if (promo._source === "displate") rebuilt.push(promo);
+		// ponytail: replay changes are not evidence that an observed campaign never existed.
+		else rebuilt.push(promo);
 	}
 	return rebuilt.toSorted((a, b) => {
 		const aStart = startInstant(a);
