@@ -52,7 +52,7 @@ jobs:
           printf 'History committed and pushed: %s/%s/commit/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$(git rev-parse HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Upload snapshot cache
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: snapshots-cache-${{ github.run_id }}-${{ github.run_attempt }}
           path: snapshots_cache/
