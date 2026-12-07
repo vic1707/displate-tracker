@@ -19,7 +19,7 @@
 		"typescript": "=7.0.2"
 	},
 	"dependencies": {
-		"@fullcalendar/preact": "=7.1.1",
+		"@fullcalendar/preact": "=7.1.5",
 		"linkedom": "=0.18.13",
 		"pino": "=10.4.0",
 		"preact": "=11.0.1",
