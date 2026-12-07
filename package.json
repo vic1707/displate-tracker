@@ -20,7 +20,7 @@
 	},
 	"dependencies": {
 		"@fullcalendar/preact": "=7.1.1",
-		"linkedom": "=0.18.13",
+		"linkedom": "=0.18.15",
 		"pino": "=10.4.0",
 		"preact": "=11.0.1",
 		"temporal-polyfill": "=1.0.5",
