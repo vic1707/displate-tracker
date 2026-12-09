@@ -21112,5 +21112,29 @@
 		"endDate": "2026-12-10T08:59:59Z",
 		"startDate": "2026-12-07T09:00:00Z",
 		"_source": "displate"
+	},
+	{
+		"code": "XMAS",
+		"offers": [
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 1
+				},
+				"kind": "discount",
+				"discountPercent": 25
+			},
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 2
+				},
+				"kind": "discount",
+				"discountPercent": 33
+			}
+		],
+		"endDate": "2026-12-10T08:59:59Z",
+		"startDate": "2026-12-09T09:00:00Z",
+		"_source": "displate"
 	}
 ]
