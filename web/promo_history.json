@@ -21296,5 +21296,45 @@
 		"endDate": "2026-12-14T08:59:59Z",
 		"startDate": "2026-12-13T09:00:00Z",
 		"_source": "displate"
+	},
+	{
+		"code": "GIFT",
+		"offers": [
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 1
+				},
+				"kind": "discount",
+				"discountPercent": 23
+			},
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 2
+				},
+				"kind": "discount",
+				"discountPercent": 31
+			},
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 3
+				},
+				"kind": "discount",
+				"discountPercent": 36
+			},
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 5
+				},
+				"kind": "discount",
+				"discountPercent": 41
+			}
+		],
+		"endDate": "2026-12-14T08:59:59Z",
+		"startDate": "2026-12-13T11:36:49Z",
+		"_source": "displate"
 	}
 ]
