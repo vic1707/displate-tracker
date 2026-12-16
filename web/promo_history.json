@@ -21416,5 +21416,45 @@
 		"endDate": "2026-12-16T08:59:59Z",
 		"startDate": "2026-12-15T09:00:00Z",
 		"_source": "displate"
+	},
+	{
+		"code": "GIFTONTIME",
+		"offers": [
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 1
+				},
+				"kind": "discount",
+				"discountPercent": 23
+			},
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 2
+				},
+				"kind": "discount",
+				"discountPercent": 29
+			},
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 3
+				},
+				"kind": "discount",
+				"discountPercent": 35
+			},
+			{
+				"condition": {
+					"kind": "minimum-quantity",
+					"quantity": 5
+				},
+				"kind": "discount",
+				"discountPercent": 40
+			}
+		],
+		"endDate": "2026-12-17T08:59:59Z",
+		"startDate": "2026-12-16T09:00:00Z",
+		"_source": "displate"
 	}
 ]
